@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>The Kria MC - Loja</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0a0015, #1a0033);
+    color: white;
+}
+
+header {
+    background: #14002a;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 0 20px purple;
+}
+
+header h1 {
+    margin: 0;
+    color: #c77dff;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+input {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    width: 250px;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #120024;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 0 15px #c77dff;
+    width: 220px;
+}
+
+.price {
+    font-size: 22px;
+}
+
+button {
+    margin-top: 30px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 15px;
+    background: #7b2cbf;
+    color: white;
+    cursor: pointer;
+}
+
+.pix-box {
+    margin-top: 30px;
+    background: #1a0033;
+    padding: 20px;
+    border-radius: 15px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>The Kria MC - Loja Oficial</h1>
+</header>
+
+<div class="container">
+
+<form action="/api/confirmar-pagamento" method="POST">
+
+    <input name="nickname" placeholder="Digite seu nick" required>
+
+    <div class="cards">
+
+        <DIV
+            class="card">
+            <h2>VIP PRATA</h2>
+            <p>Benefícios exclusivos</p>
+            <div class="price">R$5</div>
+            <input type="radio" name="product" value="VIP Prata" required> (MELHOR PRA INICIAR)
+        </DIV>
+        <div class="card">
+            <h2>VIP OURO</h2>
+            <p>Benefícios exclusivos</p>
+            <div class="price">R$10</div>
+            <input type="radio" name="product" value="VIP Ouro" required> (MELHOR CUSTO-BENEFÍCIO)
+        </div>
+
+        <div class="card">
+            <h2>VIP DIAMANTE</h2>
+            <p>Benefícios exclusivos</p>
+            <div class="price">R$20</div>
+            <input type="radio" name="product" value="VIP Diamante" required>(EM BREVE)
+        </div>
+
+        <div class="card">
+            <h2>VIP RUBI</h2>
+            <p>Benefícios exclusivos</p>
+            <div class="price">R$30</div>
+            <input type="radio" name="product" value="VIP Rubi" required>(EM BREVE)
+        </div>
+
+        <div class="card">
+            <h2>VIP ESMERALDA</h2>
+            <p>Benefícios exclusivos</p>
+            <div class="price">R$40</div>
+            <input type="radio" name="product" value="VIP Esmeralda" required>(EM BREVE)
+        </div>
+
+        <div class="card">
+            <h2>VIP SAFIRA</h2>
+            <p>Benefícios exclusivos</p>
+            <div class="price">R$50</div>
+            <input type="radio" name="product" value="VIP Safira" required> (EM BREVE)
+        </div>
+
+    </div>
+
+    <div class="pix-box">
+        <h3>💰 Pagamento via Pix</h3>
+        <p>Chave Pix:</p>
+        <b>thekriamc@gmail.com</b>
+        <p>Após pagar, clique abaixo</p>
+    </div>
+
+    <button type="submit">Confirmar Compra</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
